@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "0-arare") (type "KiCad") (uri "${KIPRJMOD}/../../../lib/0-arare.kicad_sym") (options "") (descr ""))
+)
